@@ -1,0 +1,11 @@
+{
+  "name": "Toast Assist",
+  "version": "1.0.0",
+  "gameVersion": [
+    "1.0.1",
+    "1.0.2"
+  ],
+  "author": "Mano-Craft",
+  "offline": true,
+  "description": "Keys while playing a level: Q takes the toast back to the last safe spot it rested on (0.1 s still), W flies straight up while held and the toast then hovers, S flies down, Space jumps at 45° up and to the right (also in the air, as often as you like), A / D move left / right while held, Ctrl makes W / S / A / D twice as fast, E puts it straight into the goal toaster, 1 turns NoClip on / off (flying with W / A / S / D goes through everything, with fly mode on also flying from a flip), 2 sets a checkpoint and 3 takes the toast back to it, 4 turns fly mode on / off (flip the toast in the air too). Off in multiplayer races. Runs using it send no time to the online leaderboards. Changes no game file: works next to every other mod. While it is on, the game runs offline (no Steam login, no online servers) - after a restart."
+}
