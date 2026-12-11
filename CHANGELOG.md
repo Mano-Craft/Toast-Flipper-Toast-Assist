@@ -8,7 +8,7 @@
 
 ### 1.0.0 – 3. Dezember 2026
 
-Erste Veröffentlichung. Für Toast Flipper **1.0.1** und **1.0.2**, braucht Mano-Loader **1.0.0**.
+Erste Veröffentlichung. Für Toast Flipper **1.0.1**, **1.0.2** und **1.0.3**, braucht Mano-Loader **1.0.0**.
 
 - **Q** bringt den Toast an die letzte sichere Stelle zurück.
 - **W** fliegt nach oben und lässt den Toast danach schweben, **S** fliegt nach unten, **A / D** bewegen nach links / rechts.
@@ -28,7 +28,7 @@ Erste Veröffentlichung. Für Toast Flipper **1.0.1** und **1.0.2**, braucht Man
 
 ### 1.0.0 – December 3, 2026
 
-First release. For Toast Flipper **1.0.1** and **1.0.2**, needs Mano-Loader **1.0.0**.
+First release. For Toast Flipper **1.0.1**, **1.0.2** and **1.0.3**, needs Mano-Loader **1.0.0**.
 
 - **Q** takes the toast back to the last safe spot.
 - **W** flies up and then lets the toast hover, **S** flies down, **A / D** move left / right.
