@@ -1,9 +1,11 @@
 {
   "name": "Toast Assist",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "gameVersion": [
     "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.3",
+    "1.0.4"
   ],
   "author": "Mano-Craft",
   "updateUrl": "https://mano-craft.github.io/Toast-Flipper-Toast-Assist/version.json",
