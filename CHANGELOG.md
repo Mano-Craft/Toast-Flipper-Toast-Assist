@@ -8,9 +8,9 @@
 
 ### 1.0.1 – 18. Dezember 2026
 
-Für Toast Flipper **1.0.1**, **1.0.2**, **1.0.3** und **1.0.4**, braucht Mano-Loader **1.0.0 oder höher**.
+Für Toast Flipper **1.0.1 – 1.0.6**, braucht Mano-Loader **1.0.0 oder höher**.
 
-- **Läuft mit Toast Flipper 1.0.4.** Die neue Spielversion steht jetzt in der `mod.json`, damit das Mods-Menü keinen Hinweis mehr zeigt.
+- **Läuft mit Toast Flipper 1.0.4, 1.0.5 und 1.0.6.** Die neuen Spielversionen stehen jetzt in der `mod.json`, damit das Mods-Menü keinen Hinweis mehr zeigt.
 - Alle Tasten und Funktionen bleiben wie bisher.
 
 ### 1.0.0 – 3. Dezember 2026
@@ -32,9 +32,9 @@ Erste Veröffentlichung. Für Toast Flipper **1.0.1** und **1.0.2**, braucht Man
 
 ### 1.0.1 – December 18, 2026
 
-For Toast Flipper **1.0.1**, **1.0.2**, **1.0.3** and **1.0.4**, needs Mano-Loader **1.0.0 or higher**.
+For Toast Flipper **1.0.1 – 1.0.6**, needs Mano-Loader **1.0.0 or higher**.
 
-- **Works with Toast Flipper 1.0.4.** The new game version is now in `mod.json`, so the mods menu no longer shows a note.
+- **Works with Toast Flipper 1.0.4, 1.0.5 and 1.0.6.** The new game versions are now in `mod.json`, so the mods menu no longer shows a note.
 - All keys and features stay as before.
 
 ### 1.0.0 – December 3, 2026
